@@ -10,32 +10,16 @@ Building production **Generative AI (RAG)** APIs, **Computer Vision** systems, a
 - 💻 **Core Focus:** AI/ML Engineering, Backend API Development, and Linux/Systems Infrastructure
 - ⚙️ **Currently Building:** GPU-accelerated RAG REST APIs with **FastAPI, LangChain, ChromaDB, and Hugging Face**
 - 📍 **Location:** Dubai / Sharjah, UAE — Open to **AI Engineer, Software Engineer & Systems/IT** roles
-- 🌐 **Portfolio:** [aswinkrishna.vercel.app](https://vercel.app)
+- 🌐 **Portfolio:** [aswinkrishna.vercel.app](YOUR_PORTFOLIO_URL)
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Languages**  
-![Python](https://shields.io)
-![Go](https://shields.io)
-![C](https://shields.io)
-![SQL](https://shields.io)
-
-**AI, LLMs & Machine Learning**  
-![LangChain](https://shields.io)
-![Hugging Face](https://shields.io)
-![TensorFlow](https://shields.io)
-![Scikit-Learn](https://shields.io)
-![OpenCV](https://shields.io)
-
-**Backend, Cloud & Infrastructure**  
-![FastAPI](https://shields.io)
-![ChromaDB](https://shields.io)
-![AWS](https://shields.io)
-![Azure](https://shields.io)
-![Linux](https://shields.io)
-![Git](https://shields.io)
+- **Languages:** `Python` `Go` `C` `SQL`
+- **AI, LLMs & Machine Learning:** `LangChain` `Hugging Face` `TensorFlow` `TensorFlow Lite` `Keras` `XGBoost` `Scikit-Learn` `OpenCV`
+- **Backend, Vector DBs & APIs:** `FastAPI` `ChromaDB` `REST APIs` `OpenRouter API` `MySQL`
+- **Cloud & Infrastructure:** `AWS` `Azure` `Linux` `CUDA` `Raspberry Pi` `Git`
 
 ---
 
@@ -60,5 +44,5 @@ Building production **Generative AI (RAG)** APIs, **Computer Vision** systems, a
 ---
 
 ### 🤝 Connect With Me
-- 💼 **LinkedIn:** [https://linkedin.com](https://linkedin.com)
-- 🌐 **Portfolio:** [aswinkrishna.vercel.app](https://vercel.app)
+- 💼 **LinkedIn:** [Visit Linkedin(https://www.linkedin.com/in/aswin-krishna-7777777777777777777)]
+- 🌐 **Portfolio:** [Visit Portfolio](aswinkrishna.vercel.app)
